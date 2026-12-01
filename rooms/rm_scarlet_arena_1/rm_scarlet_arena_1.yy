@@ -53,11 +53,11 @@
           1,10,-3,11,20,44,14,15,16,17,13,14,15,16,17,13,14,15,16,17,44,31,44,11,12,-12,-2147483648,15,11,14,15,
           16,17,22,14,15,16,17,22,14,15,16,17,-17,-2147483648,15,11,23,24,25,26,31,23,24,25,26,31,23,24,25,26,
           -75,-2147483648,
-        ],"TileDataFormat":1,},"tilesetId":{"name":"ts_scarlet_2","path":"tilesets/ts_scarlet_2/ts_scarlet_2.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
+        ],"TileDataFormat":1,},"tilesetId":{"name":"ts_scarlet_3","path":"tilesets/ts_scarlet_3/ts_scarlet_3.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"ts_scarlet_3","depth":400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"ts_scarlet_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":12,"SerialiseWidth":32,"TileCompressedData":[
           -120,-2147483648,-8,11,-24,-2147483648,-12,11,-20,-2147483648,-12,11,-20,-2147483648,-4,11,-4,-2147483648,
           -4,11,-21,-2147483648,-3,11,-132,-2147483648,
-        ],"TileDataFormat":1,},"tilesetId":{"name":"ts_scarlet_3","path":"tilesets/ts_scarlet_3/ts_scarlet_3.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
+        ],"TileDataFormat":1,},"tilesetId":{"name":"ts_scarlet_4","path":"tilesets/ts_scarlet_4/ts_scarlet_4.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":15.0,"animationSpeedType":0,"colour":4278190080,"depth":500,"effectEnabled":true,"effectType":null,"gridX":20,"gridY":20,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],
   "name":"rm_scarlet_arena_1",

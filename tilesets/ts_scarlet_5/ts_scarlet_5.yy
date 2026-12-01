@@ -1,14 +1,14 @@
 {
   "$GMTileSet":"v1",
-  "%Name":"ts_scarlet_flowertiles",
+  "%Name":"ts_scarlet_5",
   "autoTileSets":[],
   "macroPageTiles":{
     "SerialiseHeight":0,
     "SerialiseWidth":0,
     "TileSerialiseData":[],
   },
-  "name":"ts_scarlet_flowertiles",
-  "out_columns":3,
+  "name":"ts_scarlet_5",
+  "out_columns":12,
   "out_tilehborder":2,
   "out_tilevborder":2,
   "parent":{
@@ -18,8 +18,8 @@
   "resourceType":"GMTileSet",
   "resourceVersion":"2.0",
   "spriteId":{
-    "name":"spr_scarlet_flowertiles",
-    "path":"sprites/spr_scarlet_flowertiles/spr_scarlet_flowertiles.yy",
+    "name":"spr_scarlet_5",
+    "path":"sprites/spr_scarlet_5/spr_scarlet_5.yy",
   },
   "spriteNoExport":false,
   "textureGroupId":{
@@ -34,5 +34,5 @@
   "tileWidth":20,
   "tilexoff":0,
   "tileyoff":0,
-  "tile_count":8,
+  "tile_count":144,
 }

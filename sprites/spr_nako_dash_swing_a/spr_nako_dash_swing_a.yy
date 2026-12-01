@@ -26,7 +26,7 @@
   "origin":4,
   "parent":{
     "name":"dash_swing",
-    "path":"folders/Sprites/Characters/Prologue/Scarlet Fields/Enemies/Nako/Movement/Attacks/dash_swing.yy",
+    "path":"folders/Sprites/Characters/Prologue/Enemies/Nako/Movement/Attacks/dash_swing.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
