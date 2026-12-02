@@ -33,8 +33,8 @@
   "nineSlice":null,
   "origin":4,
   "parent":{
-    "name":"flower_stab",
-    "path":"folders/Sprites/Characters/Party/Flower/Platformer/flower_stab.yy",
+    "name":"Stab",
+    "path":"folders/Sprites/Characters/Party/Flower/Platformer/Stab.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

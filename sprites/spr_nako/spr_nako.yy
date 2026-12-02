@@ -104,7 +104,7 @@
     ],
     "visibleRange":null,
     "volume":1.0,
-    "xorigin":14,
+    "xorigin":12,
     "yorigin":20,
   },
   "swatchColours":null,
@@ -115,5 +115,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":28,
+  "width":25,
 }

@@ -31,8 +31,8 @@
   "nineSlice":null,
   "origin":4,
   "parent":{
-    "name":"flower_pogo",
-    "path":"folders/Sprites/Characters/Party/Flower/Platformer/flower_pogo.yy",
+    "name":"Pogo",
+    "path":"folders/Sprites/Characters/Party/Flower/Platformer/Pogo.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
