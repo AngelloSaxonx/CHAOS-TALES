@@ -46,8 +46,8 @@
   },
   "origin":4,
   "parent":{
-    "name":"Movement",
-    "path":"folders/Sprites/Characters/Prologue/Enemies/Nako/Movement.yy",
+    "name":"Nako",
+    "path":"folders/Sprites/Characters/Prologue/Enemies/Nako.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

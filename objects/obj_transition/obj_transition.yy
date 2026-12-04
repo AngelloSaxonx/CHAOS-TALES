@@ -11,8 +11,8 @@
   "name":"obj_transition",
   "overriddenProperties":[],
   "parent":{
-    "name":"CHAOSTALES",
-    "path":"CHAOSTALES.yyp",
+    "name":"Objects",
+    "path":"folders/Objects.yy",
   },
   "parentObjectId":null,
   "persistent":false,

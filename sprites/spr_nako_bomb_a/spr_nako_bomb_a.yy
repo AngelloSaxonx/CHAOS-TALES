@@ -26,7 +26,7 @@
   "origin":4,
   "parent":{
     "name":"Bomb Throw",
-    "path":"folders/Sprites/Characters/Prologue/Enemies/Nako/Movement/Bomb Throw.yy",
+    "path":"folders/Sprites/Characters/Prologue/Enemies/Nako/Bomb Throw.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

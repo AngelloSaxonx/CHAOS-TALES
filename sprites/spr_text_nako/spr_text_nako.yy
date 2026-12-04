@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":4,
   "parent":{
-    "name":"Dialogue",
-    "path":"folders/Sprites/Characters/Prologue/Enemies/Nako/Dialogue.yy",
+    "name":"Nako",
+    "path":"folders/Sprites/Characters/Prologue/Enemies/Nako.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

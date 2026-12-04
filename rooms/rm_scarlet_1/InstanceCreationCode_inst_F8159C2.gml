@@ -1,3 +1,3 @@
 target_x = 20;
 target_y = 180;
-target_rm = rm_scarlet_equip1_0;
+target_rm = rm_scarlet_equip1_1;

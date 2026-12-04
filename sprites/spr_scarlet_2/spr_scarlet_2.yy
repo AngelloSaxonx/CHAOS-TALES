@@ -3,7 +3,7 @@
   "%Name":"spr_scarlet_2",
   "bboxMode":0,
   "bbox_bottom":72,
-  "bbox_left":3,
+  "bbox_left":22,
   "bbox_right":36,
   "bbox_top":29,
   "collisionKind":1,

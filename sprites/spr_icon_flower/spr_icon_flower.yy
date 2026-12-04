@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":4,
   "parent":{
-    "name":"Dialogue",
-    "path":"folders/Sprites/Characters/Party/Flower/Dialogue.yy",
+    "name":"Flower",
+    "path":"folders/Sprites/Characters/Party/Flower.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

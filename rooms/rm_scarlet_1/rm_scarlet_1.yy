@@ -66,7 +66,7 @@
           -4,31,-3,-2147483648,-6,31,-3,-2147483648,-5,31,1,10,-4,11,2,9,18,-3,9,1,21,-21,-2147483648,4,19,9,9,
           18,-5,9,2,18,21,-21,-2147483648,2,19,18,-3,9,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_scarlet_1","path":"tilesets/ts_scarlet_1/ts_scarlet_1.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"ts_scarlet_flowers","depth":300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"ts_scarlet_flowers","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":24,"SerialiseWidth":32,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"ts_scarlet_2","depth":300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"ts_scarlet_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":24,"SerialiseWidth":32,"TileCompressedData":[
           -302,-2147483648,1,5,-8,-2147483648,3,5,-2147483648,5,-20,-2147483648,1,5,-8,-2147483648,3,5,-2147483648,
           5,-20,-2147483648,1,5,-8,-2147483648,3,5,-2147483648,5,-20,-2147483648,1,5,-6,-2147483648,5,3,-2147483648,
           5,-2147483648,5,-20,-2147483648,1,7,-6,-2147483648,5,5,-2147483648,5,-2147483648,5,-25,-2147483648,7,
@@ -75,18 +75,20 @@
           -2,0,-23,-2147483648,3,5,-2147483648,5,-29,-2147483648,3,5,-2147483648,5,-29,-2147483648,3,5,-2147483648,
           5,-106,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_scarlet_2","path":"tilesets/ts_scarlet_2/ts_scarlet_2.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"ts_scarlet_2","depth":400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"ts_scarlet_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":24,"SerialiseWidth":32,"TileCompressedData":[
-          -68,-2147483648,-3,0,-154,-2147483648,-3,0,5,-2147483648,0,-2147483648,0,0,-26,-2147483648,1,0,-3,-2147483648,
-          -7,0,1,-2147483648,-8,0,-9,-2147483648,-28,0,-4,-2147483648,-28,0,-4,-2147483648,-28,0,-4,-2147483648,
-          -28,0,-4,-2147483648,-28,0,-4,-2147483648,-28,0,-4,-2147483648,-28,0,-4,-2147483648,-28,0,-4,-2147483648,
-          -28,0,-4,-2147483648,-4,11,-24,0,-4,-2147483648,-4,11,-24,0,-4,-2147483648,-4,11,-3,0,-2,28,-2,0,3,32,
-          28,28,-4,0,-5,28,-5,0,-11,-2147483648,18,37,-2147483648,-2147483648,37,41,37,-2147483648,-2147483648,
-          37,-2147483648,-2147483648,37,41,41,37,-2147483648,-2147483648,37,-14,-2147483648,18,46,-2147483648,
-          -2147483648,46,-2147483648,46,-2147483648,-2147483648,46,-2147483648,-2147483648,46,-2147483648,-2147483648,
-          46,-2147483648,-2147483648,46,-14,-2147483648,18,46,-2147483648,-2147483648,46,-2147483648,46,-2147483648,
-          -2147483648,46,-2147483648,-2147483648,46,-2147483648,-2147483648,46,-2147483648,-2147483648,46,-7,-2147483648,
+    {"$GMRTileLayer":"","%Name":"ts_scarlet_3","depth":400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"ts_scarlet_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":24,"SerialiseWidth":32,"TileCompressedData":[
+          -68,-2147483648,-3,0,-4,-2147483648,1,11,-31,-2147483648,1,11,-31,-2147483648,1,11,-26,-2147483648,1,
+          11,-4,-2147483648,1,11,-26,-2147483648,1,11,-4,-2147483648,1,11,-21,-2147483648,-3,0,8,-2147483648,0,
+          11,0,0,-2147483648,-2147483648,11,-23,-2147483648,1,0,-3,-2147483648,-4,0,4,11,0,0,-2147483648,-8,0,
+          -9,-2147483648,-28,0,-4,-2147483648,-28,0,-4,-2147483648,-28,0,-4,-2147483648,-28,0,-4,-2147483648,-28,
+          0,-4,-2147483648,-28,0,-4,-2147483648,-28,0,-4,-2147483648,-28,0,-4,-2147483648,-28,0,-4,-2147483648,
+          -4,11,-24,0,-4,-2147483648,-4,11,-24,0,-4,-2147483648,-4,11,-3,0,-2,28,-2,0,3,32,28,28,-4,0,-5,28,-5,
+          0,-11,-2147483648,18,37,-2147483648,-2147483648,37,41,37,-2147483648,-2147483648,37,-2147483648,-2147483648,
+          37,41,41,37,-2147483648,-2147483648,37,-14,-2147483648,18,46,-2147483648,-2147483648,46,-2147483648,
+          46,-2147483648,-2147483648,46,-2147483648,-2147483648,46,-2147483648,-2147483648,46,-2147483648,-2147483648,
+          46,-14,-2147483648,18,46,-2147483648,-2147483648,46,-2147483648,46,-2147483648,-2147483648,46,-2147483648,
+          -2147483648,46,-2147483648,-2147483648,46,-2147483648,-2147483648,46,-7,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_scarlet_3","path":"tilesets/ts_scarlet_3/ts_scarlet_3.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"ts_scarlet_3","depth":500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"ts_scarlet_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":24,"SerialiseWidth":32,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"ts_scarlet_4","depth":500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"ts_scarlet_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":24,"SerialiseWidth":32,"TileCompressedData":[
           -6,0,2,11,12,-30,0,2,11,12,-30,0,5,20,21,0,0,1,-31,0,1,10,-30,0,2,1,11,-28,0,-2,2,-2,11,-27,0,1,12,-5,
           11,-26,0,3,12,20,20,-3,11,-22,0,-4,11,4,12,0,0,10,-19,11,-5,0,-4,11,6,12,0,0,19,11,12,-4,0,3,10,11,20,
           -5,11,-2,20,-3,11,-5,0,-4,11,1,21,-3,0,3,10,11,3,-3,0,4,10,12,0,19,-3,11,6,12,0,0,19,11,11,-5,0,-3,11,

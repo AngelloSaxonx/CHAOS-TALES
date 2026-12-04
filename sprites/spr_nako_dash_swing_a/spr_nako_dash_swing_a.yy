@@ -26,7 +26,7 @@
   "origin":4,
   "parent":{
     "name":"Dash Swing",
-    "path":"folders/Sprites/Characters/Prologue/Enemies/Nako/Movement/Dash Swing.yy",
+    "path":"folders/Sprites/Characters/Prologue/Enemies/Nako/Dash Swing.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

@@ -1,11 +1,11 @@
 {
   "$GMSprite":"v2",
   "%Name":"spr_nako_dash_swing_b",
-  "bboxMode":0,
+  "bboxMode":2,
   "bbox_bottom":39,
   "bbox_left":0,
-  "bbox_right":27,
-  "bbox_top":4,
+  "bbox_right":25,
+  "bbox_top":9,
   "collisionKind":1,
   "collisionTolerance":0,
   "DynamicTexturePage":false,
@@ -31,7 +31,7 @@
   "origin":4,
   "parent":{
     "name":"Dash Swing",
-    "path":"folders/Sprites/Characters/Prologue/Enemies/Nako/Movement/Dash Swing.yy",
+    "path":"folders/Sprites/Characters/Prologue/Enemies/Nako/Dash Swing.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
