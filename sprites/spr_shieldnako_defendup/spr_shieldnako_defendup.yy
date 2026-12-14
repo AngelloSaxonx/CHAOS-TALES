@@ -12,10 +12,7 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"610d73b1-eded-4199-a248-fbb0e84e5bf4","name":"610d73b1-eded-4199-a248-fbb0e84e5bf4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"6b31abeb-8a11-4cae-87b9-8bf442c2f31e","name":"6b31abeb-8a11-4cae-87b9-8bf442c2f31e","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"91c8bd04-ca1b-4223-b728-067f4254b9ac","name":"91c8bd04-ca1b-4223-b728-067f4254b9ac","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"b9e98905-c50e-4d60-973f-916be5e75cf2","name":"b9e98905-c50e-4d60-973f-916be5e75cf2","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"a5e6ffbc-f7bd-4050-a982-6171116b5040","name":"a5e6ffbc-f7bd-4050-a982-6171116b5040","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":20,
   "gridY":20,
@@ -47,8 +44,8 @@
   },
   "origin":4,
   "parent":{
-    "name":"Shield Nako",
-    "path":"folders/Sprites/Characters/Prologue/Enemies/Shield Nako.yy",
+    "name":"Defendup",
+    "path":"folders/Sprites/Characters/Prologue/Enemies/Shield Nako/Defendup.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
@@ -71,7 +68,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":4.0,
+    "length":1.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -93,17 +90,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"610d73b1-eded-4199-a248-fbb0e84e5bf4","path":"sprites/spr_shieldnako_defendup/spr_shieldnako_defendup.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"11f9d5e1-34a7-4002-8e5b-85fbd6518bc2","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"6b31abeb-8a11-4cae-87b9-8bf442c2f31e","path":"sprites/spr_shieldnako_defendup/spr_shieldnako_defendup.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"09604f02-3387-4728-9432-593be0d4e684","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"91c8bd04-ca1b-4223-b728-067f4254b9ac","path":"sprites/spr_shieldnako_defendup/spr_shieldnako_defendup.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"d5f15736-7027-4a2e-8d82-66cbb1867d21","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"b9e98905-c50e-4d60-973f-916be5e75cf2","path":"sprites/spr_shieldnako_defendup/spr_shieldnako_defendup.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"dd4f5fd4-8a6e-4684-bae3-eba91900ff0f","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"a5e6ffbc-f7bd-4050-a982-6171116b5040","path":"sprites/spr_shieldnako_defendup/spr_shieldnako_defendup.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"492e89ca-9699-463c-a3f4-f4b125c71369","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

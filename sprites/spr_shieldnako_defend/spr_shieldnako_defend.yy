@@ -44,8 +44,8 @@
   },
   "origin":4,
   "parent":{
-    "name":"Shield Nako",
-    "path":"folders/Sprites/Characters/Prologue/Enemies/Shield Nako.yy",
+    "name":"Defend",
+    "path":"folders/Sprites/Characters/Prologue/Enemies/Shield Nako/Defend.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
