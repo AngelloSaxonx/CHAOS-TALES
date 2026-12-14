@@ -23,7 +23,7 @@ switch(nakoPhase)
 	and (y > TargetY) //the target is above us  
 	and (x < TargetX) //target is to the right 
 	{
-		sprite_index = spr_nako_dashswing_a //preparing to strike 
+		sprite_index = spr_nako_dashswing_slash //preparing to strike 
 		image_xscale = 1 //don't mirror 
 	}
 	if ((image_xscale > 0) or xspd > 0) //not mirrored 
@@ -37,7 +37,7 @@ switch(nakoPhase)
 	and (y > TargetY) //the target is above us  
 	and (x > TargetX) //target is to the left 
 	{
-		sprite_index = spr_nako_dashswing_a //preparing to strike 
+		sprite_index = spr_nako_dashswing_slash //preparing to strike 
 		image_xscale = -1 //mirror 
 	}	
 	if ((image_xscale < 0) or (xspd < 0)) //Target Behind 
@@ -61,7 +61,7 @@ switch(nakoPhase)
 	}
 	
 	//alarm[0] = 60 
-	if sprite_index = spr_nako_dashswing_a 
+	if sprite_index = spr_nako_dashswing_slash 
 	//and (image_xscale > 0) //not mirrored 
 	{
 		sprite_index = spr_nako_dashswing_b //upper cut 
@@ -77,7 +77,7 @@ switch(nakoPhase)
 	case 2: //Pose after swing 
 	stopMovement = false 
 	if sprite_index = spr_nako_dashswing_b 
-	sprite_index = spr_nako_dashswing_a
+	sprite_index = spr_nako_dashswing_slash
 	if sprite_index = spr_nako_dashswing_d
 	sprite_index = spr_nako_dashswing_c
 	//alarm[0] = 22 //the duration of obj_nako_slash_hitbox 
