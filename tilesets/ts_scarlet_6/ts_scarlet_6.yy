@@ -18,8 +18,8 @@
   "resourceType":"GMTileSet",
   "resourceVersion":"2.0",
   "spriteId":{
-    "name":"spr_scarlet_7",
-    "path":"sprites/spr_scarlet_7/spr_scarlet_7.yy",
+    "name":"spr_scarlet_8",
+    "path":"sprites/spr_scarlet_8/spr_scarlet_8.yy",
   },
   "spriteNoExport":false,
   "textureGroupId":{

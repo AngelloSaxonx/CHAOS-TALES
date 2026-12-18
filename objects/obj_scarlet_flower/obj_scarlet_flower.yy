@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_scarlet_flower_1",
-    "path":"sprites/spr_scarlet_flower_1/spr_scarlet_flower_1.yy",
+    "name":"spr_scarlet_flower",
+    "path":"sprites/spr_scarlet_flower/spr_scarlet_flower.yy",
   },
   "spriteMaskId":null,
   "visible":true,

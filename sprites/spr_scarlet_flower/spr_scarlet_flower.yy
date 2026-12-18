@@ -1,27 +1,27 @@
 {
   "$GMSprite":"v2",
-  "%Name":"spr_scarlet_climb",
-  "bboxMode":0,
-  "bbox_bottom":39,
+  "%Name":"spr_scarlet_flower",
+  "bboxMode":2,
+  "bbox_bottom":20,
   "bbox_left":0,
-  "bbox_right":39,
+  "bbox_right":18,
   "bbox_top":0,
-  "collisionKind":0,
+  "collisionKind":1,
   "collisionTolerance":0,
   "DynamicTexturePage":false,
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"79cb0caf-7053-4b45-979a-48658b8204bd","name":"79cb0caf-7053-4b45-979a-48658b8204bd","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"c13e9922-766c-4ade-a30b-f3f74e66cff4","name":"c13e9922-766c-4ade-a30b-f3f74e66cff4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":20,
   "gridY":20,
-  "height":40,
+  "height":21,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"4c85cf28-396e-469d-9e09-b1ea44bd1c1f","blendMode":0,"displayName":"default","isLocked":false,"name":"4c85cf28-396e-469d-9e09-b1ea44bd1c1f","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"76e9b576-508a-4d90-9766-36b2b10a8290","blendMode":0,"displayName":"default","isLocked":false,"name":"76e9b576-508a-4d90-9766-36b2b10a8290","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
-  "name":"spr_scarlet_climb",
+  "name":"spr_scarlet_flower",
   "nineSlice":null,
   "origin":0,
   "parent":{
@@ -33,7 +33,7 @@
   "resourceVersion":"2.0",
   "sequence":{
     "$GMSequence":"v1",
-    "%Name":"spr_scarlet_climb",
+    "%Name":"spr_scarlet_flower",
     "autoRecord":true,
     "backdropHeight":768,
     "backdropImageOpacity":0.5,
@@ -57,7 +57,7 @@
       "resourceType":"KeyframeStore<MomentsEventKeyframe>",
       "resourceVersion":"2.0",
     },
-    "name":"spr_scarlet_climb",
+    "name":"spr_scarlet_flower",
     "playback":1,
     "playbackSpeed":30.0,
     "playbackSpeedType":0,
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"79cb0caf-7053-4b45-979a-48658b8204bd","path":"sprites/spr_scarlet_climb/spr_scarlet_climb.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"a5dc56b0-aae5-44b8-b01d-c8e16f578d1d","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"c13e9922-766c-4ade-a30b-f3f74e66cff4","path":"sprites/spr_scarlet_flower/spr_scarlet_flower.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"432ced53-7832-4d47-b7d8-10b7aa32b223","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
@@ -86,5 +86,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":40,
+  "width":19,
 }

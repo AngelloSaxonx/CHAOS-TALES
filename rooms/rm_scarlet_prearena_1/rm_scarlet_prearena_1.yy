@@ -43,25 +43,19 @@
           11,1,14,-6,9,1,268435474,-13,9,1,268435474,-8,9,1,268435474,-16,9,1,268435474,-8,9,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_scarlet_1","path":"tilesets/ts_scarlet_1/ts_scarlet_1.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"ts_scarlet_2","depth":300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"ts_scarlet_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":12,"SerialiseWidth":32,"TileCompressedData":[
-          -85,-2147483648,6,6,7,8,9,10,11,-26,-2147483648,6,18,19,20,21,22,23,-26,-2147483648,6,30,31,32,33,34,
-          35,-22,-2147483648,10,268435533,268435532,268435531,268435532,42,43,44,45,46,47,-22,-2147483648,10,268435545,
-          268435544,268435543,268435544,54,55,56,57,58,59,-22,-2147483648,10,268435557,268435556,268435555,268435556,
-          66,67,68,69,70,71,-133,-2147483648,
-        ],"TileDataFormat":1,},"tilesetId":{"name":"ts_scarlet_5","path":"tilesets/ts_scarlet_5/ts_scarlet_5.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"ts_scarlet_3","depth":400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"ts_scarlet_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":12,"SerialiseWidth":32,"TileCompressedData":[
           -43,-2147483648,2,1,11,-30,-2147483648,2,10,11,-6,-2147483648,-3,11,1,20,-5,11,-14,-2147483648,1,1,-10,
           11,7,21,-2147483648,19,21,10,11,11,-12,-2147483648,2,11,2,-9,11,1,21,-5,-2147483648,3,21,10,11,-10,-2147483648,
           1,19,-9,11,1,21,-9,-2147483648,4,10,11,11,0,-9,-2147483648,1,10,-8,11,-10,-2147483648,6,10,11,11,3,-2147483648,
           -2147483648,-3,11,1,21,-3,-2147483648,1,19,-8,11,-10,-2147483648,9,10,11,11,12,-2147483648,-2147483648,
           11,11,12,-29,-2147483648,-2,11,1,12,-93,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_scarlet_3","path":"tilesets/ts_scarlet_3/ts_scarlet_3.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"ts_scarlet_4","depth":500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"ts_scarlet_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":12,"SerialiseWidth":32,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"ts_scarlet_3","depth":400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"ts_scarlet_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":12,"SerialiseWidth":32,"TileCompressedData":[
           -85,-2147483648,1,10,-6,11,-25,-2147483648,2,19,20,-5,11,-27,-2147483648,1,10,-4,11,-9,-2147483648,-2,
           11,1,12,-14,-2147483648,4,1,11,11,20,-6,11,-5,-2147483648,-2,11,1,12,-14,-2147483648,5,10,11,21,-2147483648,
           19,-5,11,-2,-2147483648,-5,11,1,12,-14,-2147483648,6,10,12,-2147483648,-2147483648,0,10,-4,11,-2,-2147483648,
           -7,11,-25,-2147483648,-7,11,-87,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_scarlet_4","path":"tilesets/ts_scarlet_4/ts_scarlet_4.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":15.0,"animationSpeedType":0,"colour":4278190080,"depth":600,"effectEnabled":true,"effectType":null,"gridX":20,"gridY":20,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
+    {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":15.0,"animationSpeedType":0,"colour":4278190080,"depth":500,"effectEnabled":true,"effectType":null,"gridX":20,"gridY":20,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],
   "name":"rm_scarlet_prearena_1",
   "parent":{

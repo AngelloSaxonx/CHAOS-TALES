@@ -43,11 +43,11 @@
           -6,9,1,18,-3,9,1,18,-4,9,1,18,-3,9,1,21,-10,-2147483648,1,19,-3,9,1,18,-5,9,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_scarlet_1","path":"tilesets/ts_scarlet_1/ts_scarlet_1.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"ts_scarlet_2","depth":300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"ts_scarlet_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":12,"SerialiseWidth":32,"TileCompressedData":[
-          -131,-2147483648,-12,32,-6,0,-12,-2147483648,10,5,6,7,8,4,5,6,7,8,4,-4,44,-6,0,-12,-2147483648,14,14,
-          15,16,17,13,14,15,16,17,13,41,37,41,37,-6,0,-12,-2147483648,14,14,15,16,17,22,14,15,16,17,22,-2147483648,
-          46,-2147483648,46,-6,0,-12,-2147483648,15,23,24,25,26,31,23,24,25,26,31,18,46,-2147483648,46,-2147483648,
-          -5,0,2,-2147483648,18,-20,-2147483648,1,27,-9,0,2,-2147483648,27,-21,-2147483648,-5,0,4,-2147483648,
-          0,-2147483648,0,-43,-2147483648,
+          -131,-2147483648,-12,32,-6,0,-12,-2147483648,14,5,6,7,8,4,5,6,7,8,4,5,6,7,8,-6,0,-12,-2147483648,15,
+          14,15,16,17,13,14,15,16,17,13,14,15,16,17,13,-5,0,-12,-2147483648,15,14,15,16,17,22,14,15,16,17,22,14,
+          15,16,17,22,-5,0,-12,-2147483648,15,23,24,25,26,31,23,24,25,26,31,23,24,25,26,31,-5,0,2,-2147483648,
+          18,-20,-2147483648,1,27,-9,0,2,-2147483648,27,-21,-2147483648,-5,0,4,-2147483648,0,-2147483648,0,-43,
+          -2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_scarlet_3","path":"tilesets/ts_scarlet_3/ts_scarlet_3.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"ts_scarlet_3","depth":400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"ts_scarlet_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":12,"SerialiseWidth":32,"TileCompressedData":[
           -86,-2147483648,3,11,3,0,-9,-2147483648,-2,11,1,12,-6,-2147483648,1,10,-4,11,-3,-2147483648,-5,11,2,

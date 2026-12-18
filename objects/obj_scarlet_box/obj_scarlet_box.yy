@@ -1,12 +1,9 @@
 {
   "$GMObject":"",
-  "%Name":"obj_scarlet_house",
-  "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-  ],
+  "%Name":"obj_scarlet_box",
+  "eventList":[],
   "managed":true,
-  "name":"obj_scarlet_house",
+  "name":"obj_scarlet_box",
   "overriddenProperties":[],
   "parent":{
     "name":"Scarlet Fields",
@@ -31,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_scarlet_house_a",
-    "path":"sprites/spr_scarlet_house_a/spr_scarlet_house_a.yy",
+    "name":"spr_scarlet_box",
+    "path":"sprites/spr_scarlet_box/spr_scarlet_box.yy",
   },
   "spriteMaskId":null,
   "visible":true,

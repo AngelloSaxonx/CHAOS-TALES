@@ -40,19 +40,14 @@
           -2147483648,1,19,-3,9,1,18,-5,9,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_scarlet_1","path":"tilesets/ts_scarlet_1/ts_scarlet_1.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"ts_scarlet_2","depth":300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"ts_scarlet_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":12,"SerialiseWidth":32,"TileCompressedData":[
-          -101,-2147483648,6,0,1,2,3,4,5,-4,-2147483648,-2,6,11,7,8,9,10,11,6,7,8,9,10,11,-9,-2147483648,6,12,
-          13,14,15,16,17,-4,-2147483648,13,0,18,19,20,21,22,23,18,19,20,21,22,23,-9,-2147483648,6,24,25,26,27,
-          28,29,-4,-2147483648,13,0,30,31,32,33,34,35,30,31,32,33,34,35,-9,-2147483648,23,36,37,38,39,40,41,72,
-          73,74,-2147483648,0,42,43,44,45,46,47,42,43,44,45,46,47,-9,-2147483648,23,48,49,50,51,52,53,84,85,86,
-          -2147483648,0,54,55,56,57,58,59,54,55,56,57,58,59,-9,-2147483648,23,60,61,62,63,64,65,96,97,98,-2147483648,
-          0,66,67,68,69,70,71,66,67,68,69,70,71,-100,-2147483648,
-        ],"TileDataFormat":1,},"tilesetId":{"name":"ts_scarlet_5","path":"tilesets/ts_scarlet_5/ts_scarlet_5.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"ts_scarlet_3","depth":400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"ts_scarlet_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":12,"SerialiseWidth":32,"TileCompressedData":[
-          -301,-2147483648,7,37,-2147483648,-2147483648,37,-2147483648,-2147483648,37,-25,-2147483648,7,46,-2147483648,
-          -2147483648,46,-2147483648,-2147483648,46,-25,-2147483648,7,46,-2147483648,-2147483648,46,-2147483648,
-          -2147483648,46,-12,-2147483648,
+          -165,-2147483648,5,5,6,7,8,4,-4,0,-5,-2147483648,9,5,6,7,8,4,5,6,7,8,-9,-2147483648,5,14,15,16,17,13,
+          -4,0,-5,-2147483648,9,14,15,16,17,13,14,15,16,17,-9,-2147483648,5,14,15,16,17,22,-4,0,-5,-2147483648,
+          9,14,15,16,17,22,14,15,16,17,-9,-2147483648,5,23,24,25,26,31,-4,0,-5,-2147483648,9,23,24,25,26,31,23,
+          24,25,26,-17,-2147483648,7,37,-2147483648,-2147483648,37,-2147483648,-2147483648,37,-25,-2147483648,
+          7,46,-2147483648,-2147483648,46,-2147483648,-2147483648,46,-25,-2147483648,7,46,-2147483648,-2147483648,
+          46,-2147483648,-2147483648,46,-12,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_scarlet_3","path":"tilesets/ts_scarlet_3/ts_scarlet_3.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"ts_scarlet_4","depth":500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"ts_scarlet_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":12,"SerialiseWidth":32,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"ts_scarlet_3","depth":400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"ts_scarlet_3","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":12,"SerialiseWidth":32,"TileCompressedData":[
           -9,-2147483648,-6,11,-26,-2147483648,-6,11,-26,-2147483648,-6,11,-25,-2147483648,1,10,-7,11,2,20,21,
           -3,-2147483648,1,19,-7,11,-11,-2147483648,1,19,-5,11,2,20,21,-6,-2147483648,2,21,10,-5,11,1,21,-11,-2147483648,
           1,10,-3,11,1,21,-9,-2147483648,2,19,20,-3,11,2,12,0,-11,-2147483648,4,19,11,11,12,-12,-2147483648,5,
@@ -60,12 +55,12 @@
           -5,-2147483648,2,10,11,-14,-2147483648,11,10,11,12,-2147483648,38,39,-2147483648,10,2,2,12,-5,-2147483648,
           2,10,11,-100,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_scarlet_3","path":"tilesets/ts_scarlet_3/ts_scarlet_3.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRTileLayer":"","%Name":"ts_scarlet_5","depth":600,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"ts_scarlet_5","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":12,"SerialiseWidth":32,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"ts_scarlet_4","depth":500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"ts_scarlet_4","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":12,"SerialiseWidth":32,"TileCompressedData":[
           -9,-2147483648,2,11,12,-30,-2147483648,2,11,12,-30,-2147483648,2,11,12,-10,-2147483648,1,0,-10,-2147483648,
           -10,11,1,21,-21,-2147483648,-9,11,1,12,-19,-2147483648,-9,11,-3,20,1,21,-18,-2147483648,-9,11,1,21,-22,
           -2147483648,-4,11,-160,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"ts_scarlet_4","path":"tilesets/ts_scarlet_4/ts_scarlet_4.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":15.0,"animationSpeedType":0,"colour":4278190080,"depth":700,"effectEnabled":true,"effectType":null,"gridX":20,"gridY":20,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
+    {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":15.0,"animationSpeedType":0,"colour":4278190080,"depth":600,"effectEnabled":true,"effectType":null,"gridX":20,"gridY":20,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],
   "name":"rm_scarlet_right_2",
   "parent":{
