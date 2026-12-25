@@ -1,3 +1,3 @@
 target_x = 20;
 target_y = 400;
-target_rm = rm_scarlet_tree2_1;
+target_rm = rm_scarlet_equip2_1;

@@ -1,19 +1,18 @@
-Prologue: Mt.Cursive
+Prologue: Beggining
 Chapter 1: Rainbow Jardinage
-Chapter 2: Un-Vision
+Chapter 2: Sinister Minds
 Chapter 3: Looping the Floors
-Chapter 4: Festival on the Heights
-Chapter 5: Dungeons and Judgements
-Chapter 6: Penumbra Skies
-Chapter 7: Finale
+Chapter 4: Race, Heights and Isles
+Chapter 5: Light and Dark
+
 
 Prologue: Mt. Cursive
--Scarlet Fields [1] (10%)
--Octoberfals [2] 
--Stairway to Heights [3]
--Green Petals [4]
--Waters Humid [5]
--Darl, Light and Snow [6]
--Ancient Cite [7]
+-Scarlet Fields (10%)
+-Octoberfals
+-Stairway to Heights
+-Green Petals
+-20 Feet at Droplet's Bays
+-Darl, Light and Snow
+-Ancient Cite
 
 Chapter 1: 
